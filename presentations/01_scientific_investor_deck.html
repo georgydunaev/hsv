@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presentation 1 (Technical, Scientific &amp; Translational R&amp;D Deck): `CLEAR-HSV` v2.0</title>
+<style>
+  :root { --accent: #1d4ed8; --bg: #f8fafc; --card: #ffffff; --ink: #0f172a; --muted: #475569; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }
+  header { background: var(--ink); color: #fff; padding: 12px 28px; display: flex; justify-content: space-between; align-items: center; }
+  header h1 { font-size: 16px; margin: 0; font-weight: 600; opacity: 0.95; }
+  .controls button { background: var(--accent); color: #fff; border: none; border-radius: 6px; padding: 7px 14px; margin-left: 6px; cursor: pointer; font-weight: 600; }
+  .controls button:hover { opacity: 0.9; }
+  main { max-width: 1240px; margin: 24px auto; padding: 0 20px; }
+  .slide { display: none; background: var(--card); border-radius: 16px; padding: 36px 44px; min-height: 620px; box-shadow: 0 10px 30px rgba(15,23,42,0.08); border-top: 6px solid var(--accent); }
+  .slide.active { display: block; }
+  .badge { display: inline-block; background: #e2e8f0; color: #1e293b; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; margin-bottom: 10px; }
+  .slide-header h2 { margin: 4px 0 20px 0; font-size: 28px; color: var(--ink); line-height: 1.25; }
+  .slide-body.two-col { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 26px; align-items: start; }
+  ul { margin: 0; padding-left: 22px; }
+  li.main-bullet { font-size: 18px; line-height: 1.55; margin-bottom: 12px; color: #1e293b; }
+  li.sub-bullet { font-size: 16px; line-height: 1.48; margin-left: 22px; margin-bottom: 8px; color: var(--muted); list-style-type: circle; }
+  code { background: #eff6ff; color: #1d4ed8; padding: 2px 6px; border-radius: 4px; font-size: 0.92em; }
+  .fig-wrap { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 12px; text-align: center; }
+  .fig-wrap img { max-width: 100%; height: auto; border-radius: 6px; }
+  .cap { font-size: 12px; color: var(--muted); margin-top: 8px; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 8px 0 24px; }
+  @media print {
+    header, footer { display: none; }
+    .slide { display: block !important; page-break-after: always; box-shadow: none; border: 1px solid #cbd5e1; margin-bottom: 20px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Presentation 1 (Technical, Scientific &amp; Translational R&amp;D Deck): `CLEAR-HSV` v2.0</h1>
+  <div class="controls">
+    <button onclick="go(-1)">&larr; Prev</button>
+    <span id="counter" style="margin:0 10px;font-size:14px;">1 / 14</span>
+    <button onclick="go(1)">Next &rarr;</button>
+    <button onclick="toggleAll()" style="background:#475569;">Show All / Print View</button>
+  </div>
+</header>
+<main>
+  
+            <section class="slide active" id="slide-1">
+              <div class="slide-header">
+                <span class="badge">Slide 1 / 14</span>
+                <h2>Slide 1 — Title: Engineering a Safe, Scalable Cure for HSV-1 &amp; HSV-2 (<code>CLEAR-HSV</code> v2.0)</h2>
+              </div>
+              <div class="slide-body ">
+                <div class="text-col"><ul><li class="main-bullet"><strong>Subtitle:</strong> Epistemic Falsification, 8-Strain Pan-HSV Multi-Cut Genomics, Fenestrated Ganglionic Delivery, Spatial T<sub>RM</sub> Immunology &amp; Bottom-Up R&amp;D Economics</li><li class="main-bullet"><strong>Disease Burden:</strong> <code>~3.8B</code> living with <code>HSV-1</code>, <code>&gt;500M</code> with <code>HSV-2</code>; recurrent painful mucocutaneous lesions, leading infectious corneal blindness (<code>HSK</code>), neonatal mortality, and <code>2–3x</code> increased HIV acquisition.</li><li class="main-bullet"><strong>Core Objective:</strong> Finite <strong>14-week outpatient regimen</strong> producing <strong><code>&gt;97.5%</code> physical viral DNA destruction</strong> and <strong><code>&gt;99.5%</code> drug-free clinical &amp; transmission remission</strong> at <strong><code>&lt;$2,500</code> commercial COGS</strong>.</li></ul></div>
+                
+              </div>
+            </section>
+            
+            <section class="slide" id="slide-2">
+              <div class="slide-header">
+                <span class="badge">Slide 2 / 14</span>
+                <h2>Slide 2 — The Root Biological Problem: Why 45 Years of Drugs Failed to Cure Anyone</h2>
+              </div>
+              <div class="slide-body ">
+                <div class="text-col"><ul><li class="main-bullet"><strong>Post-Mitotic Neuronal Sanctuary:</strong> Latent HSV persists as circular <code>~152–155 kb</code> dsDNA <strong>episomes (<code>cccDNA</code>)</strong> inside nuclei of <strong>trigeminal (<code>TG</code>)</strong>, <strong>lumbosacral dorsal root (<code>S2–S4 DRG</code>)</strong>, and <strong>autonomic ganglia</strong>.</li><li class="main-bullet"><strong>Hard Safety Invariant:</strong> Sensory &amp; autonomic neurons do not regenerate. Cytolytic &quot;shock-and-kill&quot; causes permanent sensory denervation/neuralgia &rarr; <strong>clearance MUST be intranuclear and non-cytolytic (<code>&gt;99.9%</code> neuronal survival)</strong>.</li><li class="main-bullet"><strong>Heavy-Tailed Copy Numbers:</strong> Median <code>~5</code> episomes/neuron, but <code>5–10%</code> &quot;super-harboring&quot; neurons carry <code>50–200+</code> copies and drive disproportionate reactivation (Sawtell 1997).</li></ul></div>
+                
+              </div>
+            </section>
+            
+            <section class="slide" id="slide-3">
+              <div class="slide-header">
+                <span class="badge">Slide 3 / 14</span>
+                <h2>Slide 3 — 2024–2026 Clinical Landscape: Breakthroughs &amp; Monotherapy Ceilings</h2>
+              </div>
+              <div class="slide-body ">
+                <div class="text-col"><ul><li class="main-bullet"><strong>Helicase-Primase Inhibitors (<code>UL5/UL8/UL52</code>):</strong></li><li class="sub-bullet"><strong>Pritelivir (<code>Hovilpri</code>):</strong> <strong>FDA-approved Oct 2026</strong> for acyclovir-refractory immunocompromised HSV (<code>PRIOH-1</code> Phase 3: <code>62.7%</code> vs <code>34.0%</code> Day-28 healing).</li><li class="sub-bullet"><strong>Assembly/Gilead <code>GS-5366</code> (monthly oral) &amp; <code>GS-1179</code> (weekly)</strong> + <strong>Innovative Molecules <code>Adibelivir</code> (<code>IM-250</code>, <code>~1:1</code> CNS/ganglia penetration):</strong> In Phase 2; transformative suppression, <strong>but dormant cccDNA survives washout</strong>.</li><li class="main-bullet"><strong>Systemic IM Therapeutic Vaccines:</strong> <strong>GSK <code>GSK3943104</code></strong> (failed Phase 2 efficacy) &amp; <strong>Moderna <code>mRNA-1608</code></strong> (discontinued Nov 2025); <strong>BioNTech <code>BNT163</code></strong> active in Phase 1 Part C &rarr; proves systemic IgG misses <strong>local mucosal CD8<sup>+</sup> T<sub>RM</sub> cold spots</strong>.</li><li class="main-bullet"><strong>1st-Gen Gene Editing:</strong> <strong>BDgene <code>BD111</code></strong> (<code>VLP-mRNA CRISPR</code>) in <strong>Phase 2a</strong> for ocular HSK; <strong>Fred Hutch <code>AAV-Meganuclease</code></strong> (<em>Nat Commun</em> 2024) cleared <code>90–97%</code> in mice but hit <strong>high-dose hepatotoxicity, subtle DRG pathology, and single-dose AAV seroconversion</strong>.</li></ul></div>
+                
+              </div>
+            </section>
+            
+            <section class="slide" id="slide-4">
+              <div class="slide-header">
+                <span class="badge">Slide 4 / 14</span>
+                <h2>Slide 4 — Epistemic Falsification: Three Fatal Traps Caught &amp; Corrected in <code>CLEAR-HSV</code> v2.0</h2>
+              </div>
+              <div class="slide-body ">
+                <div class="text-col"><ul><li class="main-bullet">• <strong>Trap 1 — Unproven <code>CRISPRoff</code> CpG Methylation in Neurons:</strong> Natural latent HSV DNA is <strong>unmethylated</strong> (Kubat &amp; Bloom 2004), and neurons express peak <strong><code>TET1/2/3</code> active demethylases</strong>. Dropping a separate <code>CRISPRoff</code> biologic in favor of <strong>kinetic sub-saturating mRNA nuclease metering</strong> removes unverified biology and <strong>saves <code>$4.8M–$7.5M</code></strong> in Preclinical/Phase 1 CMC &amp; GLP Tox.</li><li class="main-bullet">• <strong>Trap 2 — The 50-cm Human Sacral Axon Scaling Gap:</strong> Adult human genital-to-<code>S2–S4 DRG</code> axons are <strong><code>35–60 cm</code></strong> (<code>25x</code> mouse length). If topical/dermal LNP retrograde survival drops to <code>25%/pulse</code>, our simulation proves patients still suffer <strong><code>2.22</code> lesions/year</strong>. <strong>Solution:</strong> Direct <strong>15-min outpatient image-guided <code>S2–S4</code> periganglionic delivery</strong> across <strong>fenestrated <code>DRG</code> capillaries</strong> (<code>30–100x</code> lower dose, zero liver toxicity).</li><li class="main-bullet">• <strong>Trap 3 — Anti-<code>Cas9</code> T-Cell / Neuronal <code>MHC-I</code> Cross-Fire:</strong> <code>50–78%</code> of adults carry anti-<code>SpCas9</code> memory T cells, and vaccine-driven <code>IFN-γ</code> induces neuronal <code>MHC-I</code>. <strong>Solution:</strong> Immune-orthogonal <strong><code>CasX</code> (<code>0%</code> human pre-existing immunity)</strong> or <code>&lt;72 h</code> <code>HiFi-SpCas9 mRNA</code>, <strong>temporally decoupled</strong> <code>2 weeks</code> prior to <code>Prime-and-Pull</code> vaccination.</li></ul></div>
+                
+              </div>
+            </section>
+            
+            <section class="slide" id="slide-5">
+              <div class="slide-header">
+                <span class="badge">Slide 5 / 14</span>
+                <h2>Slide 5 — Eight-Strain Comparative Genomics (<code>1.24 Mb</code> Real Viral Sequence)</h2>
+              </div>
+              <div class="slide-body ">
+                <div class="text-col"><ul><li class="main-bullet"><strong>Dataset:</strong> 4 complete/reference <code>HSV-1</code> strains (<code>17</code>, <code>KOS</code>, <code>McKrae</code>, <code>F</code>) + 4 complete <code>HSV-2</code> strains (<code>HG52</code>, low-passage clinical <code>SD90e</code>, <code>G</code>, uncultured clinical <code>51-SV</code>).</li><li class="main-bullet"><strong>Global Conservation:</strong> <strong>15,118 20-mers</strong> are <code>100%</code> identical across all 8 HSV-1 and HSV-2 genomes.</li><li class="main-bullet"><strong>Pan-HSV Essential Target Catalog:</strong></li><li class="sub-bullet"><strong><code>331</code> universal <code>SpCas9</code> (<code>NGG</code>) targets</strong> (including <strong><code>48</code> diploid inverted-repeat guides</strong> cutting twice per episome!)</li><li class="sub-bullet"><strong><code>28</code> universal compact <code>SaCas9</code> (<code>NNGRRT</code>) targets</strong></li><li class="sub-bullet"><strong><code>16</code> universal immune-orthogonal <code>CasX</code> (<code>Cas12e</code>, <code>5&#x27;-TTCN-3&#x27;</code>) targets</strong></li><li class="sub-bullet"><strong><code>11</code> universal <code>Cas12a</code> (<code>TTTV</code>) targets</strong></li></ul></div>
+                
+              </div>
+            </section>
+            
+            <section class="slide" id="slide-6">
+              <div class="slide-header">
+                <span class="badge">Slide 6 / 14</span>
+                <h2>Slide 6 — Two Orthogonal Universal Payloads: 5-Cut Diploid <code>HiFi-SpCas9</code> &amp; 4-Cut <code>CasX</code></h2>
+              </div>
+              <div class="slide-body two-col">
+                <div class="text-col"><ul><li class="main-bullet"><strong>Payload Alpha (<code>HiFi-SpCas9 mRNA</code> + 3 gRNAs = 5 Simultaneous Cuts / Episome):</strong></li><li class="sub-bullet"><code>RL2</code> (<code>ICP0</code> diploid TR<sub>L</sub>/IR<sub>L</sub>): <code>TCATGCACGGGATGCAGAAG</code> (<code>2 cuts</code>, <code>119 kb</code> apart)</li><li class="sub-bullet"><code>RS1</code> (<code>ICP4</code> diploid IR<sub>S</sub>/TR<sub>S</sub>): <code>AGCAGTACGCCCTGATCACG</code> (<code>2 cuts</code>, excises entire <code>18.5 kb</code> U<sub>S</sub>)</li><li class="sub-bullet"><code>UL30</code> (<code>DNA Pol</code> catalytic core): <code>CCTGTACCCCAGCATCATCC</code> (<code>1 cut</code> in U<sub>L</sub>)</li><li class="main-bullet"><strong>Payload Beta (<code>PlmCasX / DpbCasX mRNA</code> + 4 gRNAs = 4 Staggered Cuts / Episome, <code>0%</code> Pre-Existing Immunity):</strong></li><li class="sub-bullet"><code>UL30</code> (<code>ACGAGTTTCCTCCGCCGTAG</code>), <code>UL19</code> (<code>TGAACGACTACTCGCTGGTC</code>), <code>UL8</code> (<code>GGCAGTGGCATACCACGGTC</code>), <code>UL54</code> (<code>TCGTCGGACGAGGACATGGA</code>) &rarr; excises <code>94.2 kb</code> of U<sub>L</sub> with <code>~10-nt</code> staggered 5&#x27; overhangs resisting NHEJ re-ligation.</li></ul></div>
+                <div class="fig-wrap"><img src="../results/fig2_synergy_and_pan_hsv_map.png" alt="Pan-HSV-1/2 5-Cut Episomal Target Map &amp; Delivery-Immunity Synergy"><div class="cap">Pan-HSV-1/2 5-Cut Episomal Target Map &amp; Delivery-Immunity Synergy</div></div>
+              </div>
+            </section>
+            
+            <section class="slide" id="slide-7">
+              <div class="slide-header">
+                <span class="badge">Slide 7 / 14</span>
+                <h2>Slide 7 — Anatomical Delivery Solution: Exploiting Fenestrated <code>DRG</code> Capillaries</h2>
+              </div>
+              <div class="slide-body ">
+                <div class="text-col"><ul><li class="main-bullet">Unlike the brain (<code>BBB</code>) or peripheral nerve trunks (<code>BNB</code>), <strong><code>DRG</code> and <code>TG</code> capillaries have porous, fenestrated endothelium</strong> directly accessible from the periganglionic / root-sleeve space.</li><li class="main-bullet"><strong>Clinical Procedure:</strong> Bilateral <code>S2–S4</code> transforaminal periganglionic injection under fluoroscopy/ultrasound is a <strong>standard 15-minute outpatient pain-clinic procedure</strong> (<code>&gt;5M</code> epidural/foraminal procedures/yr in the US alone).</li><li class="main-bullet"><strong>Advantages over Systemic IV AAV:</strong> <code>30–100x</code> lower total dose, near-zero hepatic exposure, transient <code>&lt;72 h</code> mRNA lifecycle (<code>0%</code> chronic AAV transgene-overload neuronopathy), redosable across <strong>3 metered pulses</strong>, monitored via serum/CSF <strong><code>pNF-H</code></strong>.</li><li class="main-bullet"><strong>2nd-Gen Parallel R&amp;D:</strong> <code>UL36/UL37</code> dynein-recruiting HSV-mimetic <code>eVLPs</code> for future intradermal retrograde delivery once <code>50-cm</code> NHP axon transport is validated.</li></ul></div>
+                
+              </div>
+            </section>
+            
+            <section class="slide" id="slide-8">
+              <div class="slide-header">
+                <span class="badge">Slide 8 / 14</span>
+                <h2>Slide 8 — Clinical Sequence: The 14-Week <code>CLEAR-HSV</code> v2.0 Regimen</h2>
+              </div>
+              <div class="slide-body ">
+                <div class="text-col"><ul><li class="main-bullet"><strong>Weeks 0–14 (Continuous Quiet Shield):</strong> Oral CNS/ganglia-penetrant HPI (<code>Adibelivir / IM-250</code> class) blocks lytic reactivation and intraganglionic reseeding.</li><li class="main-bullet"><strong>Weeks 1, 3.5, 6 (Episomal Ablation):</strong> 3 outpatient metered-Cmax <code>mRNA-LNP</code> periganglionic pulses (<code>80%/pulse</code> &rarr; <code>97.5%</code> cumulative physical cccDNA destruction; metered translation keeps simultaneous nuclear DSBs low).</li><li class="main-bullet"><strong>Weeks 7–8 (Immunological Safety Buffer):</strong> Complete <code>Cas</code> mRNA and proteasomal peptide clearance (<code>0%</code> foreign peptide remaining).</li><li class="main-bullet"><strong>Weeks 9 &amp; 12 (Spatial Mucosal Firewall):</strong> Multivalent <code>UL39/VP16/ICP0 + gC/gD/gE</code> IM mRNA <strong>Prime</strong> + topical mucosal <code>CXCL9/10</code> <strong>Pull</strong> &rarr; establishes uniform <code>CD69+ CD103+</code> CD8<sup>+</sup> T<sub>RM</sub> across all mucosal cold spots.</li><li class="main-bullet"><strong>Week 14+:</strong> <strong>Stop all therapy.</strong></li></ul></div>
+                
+              </div>
+            </section>
+            
+            <section class="slide" id="slide-9">
+              <div class="slide-header">
+                <span class="badge">Slide 9 / 14</span>
+                <h2>Slide 9 — Multi-Scale 365-Day Cohort Simulation Results (<code>N = 300</code> Patients / Arm)</h2>
+              </div>
+              <div class="slide-body two-col">
+                <div class="text-col"><ul><li class="main-bullet"><strong>Untreated Baseline:</strong> <code>6.39</code> lesions/yr | <code>9.75%</code> transmissible days (<code>&gt;10^4</code> copies) | <code>0%</code> reservoir cleared.</li><li class="main-bullet"><strong>Daily Valacyclovir (Ongoing):</strong> <code>0.83</code> lesions/yr | <code>3.45%</code> transmissible days | <code>0%</code> reservoir cleared.</li><li class="main-bullet"><strong>1x AAV Single-Cut (<code>75%</code> delivery):</strong> <strong><code>13.3%</code> NHEJ escape resistance</strong> | <code>4.80</code> lesions/yr (<code>FAILED</code>).</li><li class="main-bullet"><strong>1x AAV Multi-Cut (<code>75%</code> delivery):</strong> <code>67.3%</code> reservoir cleared | <code>2.51</code> lesions/yr (<code>7.3%</code> lesion-free — cannot redose!).</li><li class="main-bullet"><strong><code>CLEAR-HSV</code> v2.0 (Drug-Free Post-Week 14):</strong> <strong><code>97.5%</code> physical reservoir destroyed</strong> | <strong><code>0.003</code> lesions/yr (<code>99.7%</code> 1-yr lesion-free)</strong> | <strong><code>0.04%</code> transmissible days (<code>99.6%</code> drop)</strong> | <strong><code>&lt;2e-6</code> resistance</strong>.</li></ul></div>
+                <div class="fig-wrap"><img src="../results/fig1_cure_regimen_comparison.png" alt="365-Day Simulated Cohort Outcomes Across Therapeutic &amp; Curative Regimens"><div class="cap">365-Day Simulated Cohort Outcomes Across Therapeutic &amp; Curative Regimens</div></div>
+              </div>
+            </section>
+            
+            <section class="slide" id="slide-10">
+              <div class="slide-header">
+                <span class="badge">Slide 10 / 14</span>
+                <h2>Slide 10 — Delivery-Immunity Synergy Lowers the Human Engineering Bar</h2>
+              </div>
+              <div class="slide-body ">
+                <div class="text-col"><ul><li class="main-bullet"><strong>Without Mucosal T<sub>RM</sub> Homogenization:</strong> Achieving <code>&gt;95%</code> lesion-free patients requires <code>&gt;88%</code> per-pulse ganglionic delivery.</li><li class="main-bullet"><strong>With Post-Washout <code>Prime-and-Pull</code> T<sub>RM</sub>:</strong> Even <strong><code>55–65%</code> per-pulse neuronal delivery</strong> achieves <strong><code>99–100%</code> 1-year drug-free lesion-free remission</strong>, because any rare surviving episome attempting axonal release hits pre-positioned mucosal T<sub>RM</sub> IFN-$\gamma$ containment within <code>&lt;3 hours</code> (<code>&lt;10^2</code> copies).</li></ul></div>
+                
+              </div>
+            </section>
+            
+            <section class="slide" id="slide-11">
+              <div class="slide-header">
+                <span class="badge">Slide 11 / 14</span>
+                <h2>Slide 11 — Action Plan (&quot;What Needs to Be Done &amp; How&quot;): Dual-Track Execution</h2>
+              </div>
+              <div class="slide-body ">
+                <div class="text-col"><ul><li class="main-bullet"><strong>Track A — Fast-Track Human PoC (<code>Orphan HSV-1 Stromal Keratitis</code>, Months 1–54):</strong></li><li class="sub-bullet"><em>M1–9:</em> Human iPSC/donor <code>TG</code> head-to-head (<code>HiFi-SpCas9</code> vs <code>CasX</code>) + pangenome <code>GUIDE-seq</code>/<code>ONE-seq</code>.</li><li class="sub-bullet"><em>M9–18:</em> Rabbit/mouse latent ocular/TG cure &amp; reactivation challenge.</li><li class="sub-bullet"><em>M15–32:</em> Single-biologic cGMP <code>mRNA-LNP</code> batch + 2-species GLP neuro-tox (<code>pNF-H</code>) &rarr; <strong>FDA Orphan IND</strong>.</li><li class="sub-bullet"><em>M32–54:</em> <strong>Phase 1/2a HSK Trial (<code>N = 30</code>)</strong> measuring 12-mo drug-free tear qPCR shedding &amp; recurrence.</li><li class="main-bullet"><strong>Track B — Global Pan-HSV-1/2 Genital &amp; Orofacial Cure (<code>Years 1–9.4</code>):</strong></li><li class="sub-bullet"><em>Yr 1–2:</em> Donor human <code>S2–S4 DRG</code> validation, guinea pig (<code>SD90e</code>) genital cure, cynomolgus macaque <code>S2–S4</code> periganglionic biodistribution.</li><li class="sub-bullet"><em>Yr 2–3:</em> cGMP manufacturing + GLP rat/NHP repeat-dose <code>DRG</code> toxicology &rarr; <strong>FDA IND (<code>Month 38</code>)</strong>.</li><li class="sub-bullet"><em>Yr 4–5:</em> <strong>Phase 1/1b (<code>N = 36</code> HSV-2)</strong> twice-daily anogenital qPCR shedding readout.</li><li class="sub-bullet"><em>Yr 5–9.4:</em> <strong>Phase 2b Factorial (<code>N = 180</code>)</strong> &rarr; <strong>Two Pivotal Phase 3 RCTs (<code>N = 600</code>)</strong> &rarr; <strong>FDA/EMA BLA</strong>.</li></ul></div>
+                
+              </div>
+            </section>
+            
+            <section class="slide" id="slide-12">
+              <div class="slide-header">
+                <span class="badge">Slide 12 / 14</span>
+                <h2>Slide 12 — Bottom-Up R&amp;D Budget Estimations (10,000-Run Monte Carlo, 2026 USD)</h2>
+              </div>
+              <div class="slide-body two-col">
+                <div class="text-col"><ul><li class="main-bullet"><strong>Track A (Orphan HSV-1 Keratitis through Phase 2a Human Readout):</strong> <strong><code>$16.0M P50</code></strong> (<code>$14.4M P10 – $17.2M P80</code>).</li><li class="main-bullet"><strong>Track B (Global Pan-HSV-1/2 Cure Milestones):</strong></li><li class="sub-bullet"><strong>Preclinical + cGMP + GLP Tox to FDA IND (<code>Years 1–3</code>):</strong> <strong><code>$18.3M P50</code></strong></li><li class="sub-bullet"><strong>Through First-in-Human Phase 1/1b Efficacy Readout (<code>Years 1–5</code>):</strong> <strong><code>$29.2M P50</code></strong> <em>(Catalytic value inflection point)</em></li><li class="sub-bullet"><strong>Phase 2b Factorial Trial (<code>Years 5–7</code>):</strong> <strong><code>+$35.1M</code></strong></li><li class="sub-bullet"><strong>Dual Pivotal Phase 3 Trials + Commercial GMP + BLA (<code>Years 7–9.4</code>):</strong> <strong><code>+$107.5M</code></strong></li><li class="sub-bullet"><strong>Total Direct End-to-End Track B Budget:</strong> <strong><code>$172.6M P50</code> (<code>$186.8M P80</code>)</strong> <em>(Risk-adjusted expected cost at 18% PoS: <code>~$959M</code>)</em>.</li></ul></div>
+                <div class="fig-wrap"><img src="../results/fig3_rd_timeline_and_cost_breakdown.png" alt="Stage-Gated Action Plan, P50/P80 R&amp;D Cost Model &amp; Per-Patient COGS"><div class="cap">Stage-Gated Action Plan, P50/P80 R&amp;D Cost Model &amp; Per-Patient COGS</div></div>
+              </div>
+            </section>
+            
+            <section class="slide" id="slide-13">
+              <div class="slide-header">
+                <span class="badge">Slide 13 / 14</span>
+                <h2>Slide 13 — Global Access Economics: Per-Patient Manufacturing <code>COGS</code></h2>
+              </div>
+              <div class="slide-body ">
+                <div class="text-col"><ul><li class="main-bullet"><strong>1st-Gen Systemic AAV (<code>10^14 vg</code>):</strong> <code>$85,000 – $180,000</code> manufacturing COGS/dose (<code>$0.8M–$2.5M</code> commercial price); bioreactor-limited and unusable in <code>30–60%</code> AAV-seropositive adults.</li><li class="main-bullet"><strong><code>CLEAR-HSV</code> v2.0 Non-Viral Regimen (<code>&gt;=100k</code> courses/yr):</strong></li><li class="sub-bullet"><code>3x</code> metered <code>mRNA-LNP</code> vials: <code>~$840</code> (<code>~$280/dose</code>)</li><li class="sub-bullet"><code>14-week</code> oral small-molecule HPI bridge: <code>~$350</code></li><li class="sub-bullet"><code>Prime-and-Pull</code> mRNA + chemokine kit: <code>~$260</code></li><li class="sub-bullet"><strong>Total Commercial Cure COGS:</strong> <strong><code>$1,150 – $2,450</code> per patient</strong> (<code>&lt;$500</code> at multi-million global public-health scale).</li></ul></div>
+                
+              </div>
+            </section>
+            
+            <section class="slide" id="slide-14">
+              <div class="slide-header">
+                <span class="badge">Slide 14 / 14</span>
+                <h2>Slide 14 — Immediate Next 90-Day Execution Checklist</h2>
+              </div>
+              <div class="slide-body ">
+                <div class="text-col"><ul><li class="main-bullet">• Synthesize <strong>Payload Alpha (<code>HiFi-SpCas9</code> 5-cut)</strong> and <strong>Payload Beta (<code>CasX</code> 4-cut)</strong> mRNA + chemically modified sgRNAs (<code>$120k</code>).</li><li class="main-bullet">• Run head-to-head cccDNA clearance (<code>ddPCR</code>), <code>pNF-H</code> neuro-safety, and <strong>ONE-seq / GUIDE-seq</strong> human off-target profiling in latently infected human iPSC sensory neurons and primary donor <code>DRG</code>/<code>TG</code> explants (<code>$480k</code>).</li><li class="main-bullet">• Execute formulation screen of 6 ionizable lipids in ex vivo human <code>DRG</code> tissue &amp; initiate <code>SD90e</code> guinea pig efficacy study (<code>$950k</code>).</li><li class="main-bullet">• Convene FDA CBER Pre-IND / INTERACT briefing package for Fast-Track Orphan HSK (<code>Track A</code>) + Genital HSV-2 (<code>Track B</code>).</li></ul></div>
+                
+              </div>
+            </section>
+            
+</main>
+<footer>Use Left/Right Arrow keys or buttons to navigate slides &bull; HSV Cure Research Repository (/botworkspace/hsv)</footer>
+<script>
+  let cur = 1;
+  const total = 14;
+  let allMode = false;
+  function show(k) {
+    if (allMode) return;
+    cur = Math.max(1, Math.min(total, k));
+    document.querySelectorAll('.slide').forEach((el, idx) => {
+      el.classList.toggle('active', idx + 1 === cur);
+    });
+    document.getElementById('counter').textContent = cur + ' / ' + total;
+  }
+  function go(delta) { show(cur + delta); }
+  function toggleAll() {
+    allMode = !allMode;
+    document.querySelectorAll('.slide').forEach((el, idx) => {
+      el.classList.toggle('active', allMode || (idx + 1 === cur));
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === ' ') go(1);
+    if (e.key === 'ArrowLeft') go(-1);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,456 @@
+{
+  "casx_pan_hsv_discovery": {
+    "total_pan_hsv_casx_sites": 16,
+    "counts_by_gene": {
+      "UL19": 2,
+      "UL30": 5,
+      "UL8": 1,
+      "UL54": 2,
+      "UL29": 3,
+      "UL5": 1,
+      "UL9": 1,
+      "UL52": 1
+    },
+    "top_by_gene": {
+      "UL19": {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL19",
+        "spacer": "TGAACGACTACTCGCTGGTC",
+        "hsv1_pam": "TTCG",
+        "gc_pct": 55.0,
+        "hsv1_pos": 38517,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 95.25
+      },
+      "UL30": {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL30",
+        "spacer": "ACGAGTTTCCTCCGCCGTAG",
+        "hsv1_pam": "TTCG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 66459,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 95.25
+      },
+      "UL8": {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL8",
+        "spacer": "GGCAGTGGCATACCACGGTC",
+        "hsv1_pam": "TTCC",
+        "gc_pct": 65.0,
+        "hsv1_pos": 19632,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 93.75
+      },
+      "UL54": {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL54",
+        "spacer": "TCGTCGGACGAGGACATGGA",
+        "hsv1_pam": "TTCC",
+        "gc_pct": 60.0,
+        "hsv1_pos": 113863,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 87.25
+      },
+      "UL29": {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL29",
+        "spacer": "GGTAGGCGCTCTGGAGGCTG",
+        "hsv1_pam": "TTCT",
+        "gc_pct": 70.0,
+        "hsv1_pos": 59647,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 84.25
+      },
+      "UL5": {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL5",
+        "spacer": "CGGGAATCACGTCCAGGCCC",
+        "hsv1_pam": "TTCG",
+        "gc_pct": 70.0,
+        "hsv1_pos": 14658,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 80.25
+      },
+      "UL9": {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL9",
+        "spacer": "CGGGGCGGGGCGCGTTAAAA",
+        "hsv1_pam": "TTCC",
+        "gc_pct": 70.0,
+        "hsv1_pos": 20986,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 80.25
+      },
+      "UL52": {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL52",
+        "spacer": "GTCCCCAATAAACAAAAGGT",
+        "hsv1_pam": "TTCC",
+        "gc_pct": 40.0,
+        "hsv1_pos": 109322,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 70.75
+      }
+    },
+    "top_15_overall": [
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL19",
+        "spacer": "TGAACGACTACTCGCTGGTC",
+        "hsv1_pam": "TTCG",
+        "gc_pct": 55.0,
+        "hsv1_pos": 38517,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 95.25
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL30",
+        "spacer": "ACGAGTTTCCTCCGCCGTAG",
+        "hsv1_pam": "TTCG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 66459,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 95.25
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL8",
+        "spacer": "GGCAGTGGCATACCACGGTC",
+        "hsv1_pam": "TTCC",
+        "gc_pct": 65.0,
+        "hsv1_pos": 19632,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 93.75
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL30",
+        "spacer": "GCGGTGAGGACAAAGTCCTG",
+        "hsv1_pam": "TTCG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 65891,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 91.25
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL30",
+        "spacer": "TGACCGGGTACAACATCATC",
+        "hsv1_pam": "TTCG",
+        "gc_pct": 50.0,
+        "hsv1_pos": 64187,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 89.75
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL54",
+        "spacer": "TCGTCGGACGAGGACATGGA",
+        "hsv1_pam": "TTCC",
+        "gc_pct": 60.0,
+        "hsv1_pos": 113863,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 87.25
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL29",
+        "spacer": "GGTAGGCGCTCTGGAGGCTG",
+        "hsv1_pam": "TTCT",
+        "gc_pct": 70.0,
+        "hsv1_pos": 59647,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 84.25
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL29",
+        "spacer": "CAATCAATTCCAACCGGTGC",
+        "hsv1_pam": "TTCG",
+        "gc_pct": 50.0,
+        "hsv1_pos": 59924,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 81.75
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL5",
+        "spacer": "CGGGAATCACGTCCAGGCCC",
+        "hsv1_pam": "TTCG",
+        "gc_pct": 70.0,
+        "hsv1_pos": 14658,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 80.25
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL9",
+        "spacer": "CGGGGCGGGGCGCGTTAAAA",
+        "hsv1_pam": "TTCC",
+        "gc_pct": 70.0,
+        "hsv1_pos": 20986,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 80.25
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL30",
+        "spacer": "TGTAAAAGTACTGCCGCGTG",
+        "hsv1_pam": "TTCA",
+        "gc_pct": 50.0,
+        "hsv1_pos": 63406,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 77.75
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL30",
+        "spacer": "ATATCGAAGCACATGAGCTT",
+        "hsv1_pam": "TTCG",
+        "gc_pct": 40.0,
+        "hsv1_pos": 63893,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 74.75
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL19",
+        "spacer": "GGAAGGACTGCAGGAGGCGC",
+        "hsv1_pam": "TTCA",
+        "gc_pct": 70.0,
+        "hsv1_pos": 39649,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 72.25
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL52",
+        "spacer": "GTCCCCAATAAACAAAAGGT",
+        "hsv1_pam": "TTCC",
+        "gc_pct": 40.0,
+        "hsv1_pos": 109322,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 70.75
+      },
+      {
+        "editor": "CasX / Cas12e (5'-TTCN-3')",
+        "gene": "UL29",
+        "spacer": "CCCCGATCGATCGGTGGTTG",
+        "hsv1_pam": "TTCT",
+        "gc_pct": 65.0,
+        "hsv1_pos": 61384,
+        "cuts_hsv1": 1,
+        "cuts_hsv2": 1,
+        "score": 61.75
+      }
+    ]
+  },
+  "v2_falsification_and_simplified_regimen_simulation": [
+    {
+      "name": "v2-A. Peripheral Dermal LNP Alone if Human 50cm Axon Transport Drops to 25%/Pulse (Falsification Test)",
+      "category": "Falsification Stress Test",
+      "drug_free_post_treatment": true,
+      "mean_effective_reservoir_clearance_pct": 68.56,
+      "mean_shedding_days_pct": 6.496,
+      "mean_transmissible_days_pct_gt_1e4": 3.424,
+      "mean_annual_lesions": 2.223,
+      "patients_zero_lesions_1yr_pct": 11.0,
+      "patients_zero_transmissible_shedding_1yr_pct": 0.0,
+      "mean_resistant_episome_fraction": 0.0,
+      "mean_high_dsb_stress_neurons_pct": 3.042
+    },
+    {
+      "name": "v2-B. CLEAR-HSV v2.0 Single-Biologic (3x Targeted Periganglionic Metered CasX/HiFi-Cas9 mRNA-LNP [80%/pulse, 5-Cut] + 12wk IM-250 + Post-Washout T_RM Pull)",
+      "category": "CLEAR-HSV v2.0 (De-Risked Single Biologic)",
+      "drug_free_post_treatment": true,
+      "mean_effective_reservoir_clearance_pct": 97.5,
+      "mean_shedding_days_pct": 0.122,
+      "mean_transmissible_days_pct_gt_1e4": 0.04,
+      "mean_annual_lesions": 0.003,
+      "patients_zero_lesions_1yr_pct": 99.7,
+      "patients_zero_transmissible_shedding_1yr_pct": 91.3,
+      "mean_resistant_episome_fraction": 0.0,
+      "mean_high_dsb_stress_neurons_pct": 0.817
+    }
+  ],
+  "translational_cost_and_timeline_model": {
+    "Track_A_Orphan_HSV1_Keratitis_Trigeminal_Phase2a_PoC": {
+      "line_items": [
+        {
+          "stage": "Stage 1: Discovery & Lead Optimization",
+          "description": "Pan-HSV 5-cut CasX/HiFi-Cas9 + gRNA optimization, GUIDE-seq/ONE-seq in human iPSC & donor TG neurons",
+          "duration_months": 9,
+          "low_musd": 1.2,
+          "expected_mode_musd": 1.8,
+          "high_musd": 2.6,
+          "mc_p50_musd": 1.85,
+          "mc_p80_musd": 2.12
+        },
+        {
+          "stage": "Stage 2: In Vivo Efficacy & Biodistribution",
+          "description": "Murine HSV-1 keratitis/TG & rabbit ocular latency clearance + shedding trials",
+          "duration_months": 9,
+          "low_musd": 1.0,
+          "expected_mode_musd": 1.5,
+          "high_musd": 2.3,
+          "mc_p50_musd": 1.58,
+          "mc_p80_musd": 1.84
+        },
+        {
+          "stage": "Stage 3: Process Dev & cGMP Manufacturing",
+          "description": "Single-biologic cGMP mRNA + 3-gRNA LNP/eVLP ophthalmic/TG batch, release assays, ICH stability",
+          "duration_months": 12,
+          "low_musd": 2.2,
+          "expected_mode_musd": 3.2,
+          "high_musd": 4.8,
+          "mc_p50_musd": 3.36,
+          "mc_p80_musd": 3.89
+        },
+        {
+          "stage": "Stage 4: IND-Enabling GLP Toxicology",
+          "description": "2-species (rodent + NHP/rabbit) GLP ocular & trigeminal neuro-tox (pNF-H, histopathology) + FDA Orphan IND",
+          "duration_months": 10,
+          "low_musd": 1.5,
+          "expected_mode_musd": 2.2,
+          "high_musd": 3.4,
+          "mc_p50_musd": 2.34,
+          "mc_p80_musd": 2.72
+        },
+        {
+          "stage": "Stage 5: Phase 1/2a Human PoC Trial (HSK)",
+          "description": "N=30 refractory HSV-1 stromal keratitis patients (Orphan Drug pathway, oral HPI bridge, 12-mo shedding/recurrence)",
+          "duration_months": 22,
+          "low_musd": 4.5,
+          "expected_mode_musd": 6.5,
+          "high_musd": 9.5,
+          "mc_p50_musd": 6.77,
+          "mc_p80_musd": 7.75
+        }
+      ],
+      "direct_program_p10_musd": 14.4,
+      "direct_program_p50_musd": 16.0,
+      "direct_program_p80_musd": 17.2,
+      "direct_program_p90_musd": 17.8,
+      "estimated_cumulative_probability_of_success_pct": 32.0,
+      "risk_adjusted_expected_cost_per_approved_cure_musd": 50.0
+    },
+    "Track_B_Global_Pan_HSV1_2_Full_BLA_Approval": {
+      "line_items": [
+        {
+          "stage": "Phase 0: Discovery & Human Neuron Validation (Yr 1)",
+          "description": "Pan-HSV 5-cut CasX/HiFi-Cas9 mRNA-LNP + Prime-Pull immunogen selection, human DRG explant & pangenome GUIDE-seq",
+          "duration_months": 12,
+          "low_musd": 2.5,
+          "expected_mode_musd": 3.5,
+          "high_musd": 5.0,
+          "mc_p50_musd": 3.63,
+          "mc_p80_musd": 4.14
+        },
+        {
+          "stage": "Phase 0b: Guinea Pig HSV-2 Cure & NHP Delivery (Yr 2)",
+          "description": "Guinea pig SD90e genital cure study + NHP S2-S4 transforaminal periganglionic vs retrograde biodistribution",
+          "duration_months": 12,
+          "low_musd": 3.0,
+          "expected_mode_musd": 4.5,
+          "high_musd": 6.5,
+          "mc_p50_musd": 4.63,
+          "mc_p80_musd": 5.31
+        },
+        {
+          "stage": "CMC-1: cGMP Manufacturing (Phase 1/2 CTM) (Yr 2-3)",
+          "description": "cGMP mRNA-LNP 5-cut editor + Prime-Pull mRNA/chemokine kit, analytical validation & stability",
+          "duration_months": 14,
+          "low_musd": 4.0,
+          "expected_mode_musd": 5.8,
+          "high_musd": 8.5,
+          "mc_p50_musd": 6.06,
+          "mc_p80_musd": 6.95
+        },
+        {
+          "stage": "IND-Tox: GLP 2-Species Toxicology & IND Filing (Yr 3)",
+          "description": "GLP rat & cynomolgus macaque repeat-dose S2-S4 periganglionic tox (CSF pNF-H, DRG nerve conduction) + FDA IND",
+          "duration_months": 12,
+          "low_musd": 2.8,
+          "expected_mode_musd": 3.8,
+          "high_musd": 5.5,
+          "mc_p50_musd": 3.98,
+          "mc_p80_musd": 4.53
+        },
+        {
+          "stage": "Clinical Phase 1/1b First-in-Human Safety & Shedding (Yr 4-5)",
+          "description": "N=36 recurrent HSV-2 adults, dose escalation + 28-day pre/post twice-daily anogenital qPCR swabbing",
+          "duration_months": 20,
+          "low_musd": 7.5,
+          "expected_mode_musd": 10.5,
+          "high_musd": 15.0,
+          "mc_p50_musd": 10.9,
+          "mc_p80_musd": 12.43
+        },
+        {
+          "stage": "Clinical Phase 2b Randomized Regimen Trial (Yr 5-7)",
+          "description": "N=180 HSV-2 & HSV-1 patients (factorial test: Editor+HPI vs Editor+HPI+PrimePull vs HPI-alone), CMC scale-up",
+          "duration_months": 24,
+          "low_musd": 24.0,
+          "expected_mode_musd": 34.0,
+          "high_musd": 48.0,
+          "mc_p50_musd": 35.09,
+          "mc_p80_musd": 39.87
+        },
+        {
+          "stage": "Clinical Phase 3 Pivotal Trials & BLA Filing (Yr 7-9.5)",
+          "description": "Two pivotal trials (N=600 total, HSV-2 genital + HSV-1 orofacial/ocular), PPQ commercial GMP batches, FDA/EMA BLA",
+          "duration_months": 30,
+          "low_musd": 75.0,
+          "expected_mode_musd": 105.0,
+          "high_musd": 145.0,
+          "mc_p50_musd": 107.49,
+          "mc_p80_musd": 121.34
+        }
+      ],
+      "direct_program_p10_musd": 153.4,
+      "direct_program_p50_musd": 172.6,
+      "direct_program_p80_musd": 186.8,
+      "direct_program_p90_musd": 193.8,
+      "estimated_cumulative_probability_of_success_pct": 18.0,
+      "risk_adjusted_expected_cost_per_approved_cure_musd": 958.9
+    },
+    "v2_Simplification_Savings_vs_v1_Dual_Biologic_MUSD": "4.8 - 7.5 MUSD saved in Preclinical-to-Phase 1 CMC/Tox by replacing separate CRISPRoff mRNA biologic with kinetic sub-saturating mRNA pulse metering",
+    "Per_Patient_COGS_and_Access_Analysis": {
+      "Systemic_High_Dose_AAV_Gene_Therapy_1e14_vg": {
+        "manufacturing_cogs_per_patient_usd": "85,000 - 180,000",
+        "typical_commercial_price_usd": "800,000 - 2,500,000",
+        "global_scalability_500M_patients": "Infeasible (bioreactor capacity & hepatotoxicity/AAV seropositivity)"
+      },
+      "CLEAR_HSV_v2_NonViral_mRNA_LNP_3_Pulses_Plus_12wk_Oral_HPI_Plus_Vaccine": {
+        "early_clinical_cogs_per_patient_usd": "12,000 - 22,000 (small Phase 1/2 batch)",
+        "commercial_scale_cogs_per_patient_usd": "1,150 - 2,450 (at >=100,000 courses/yr: ~$280x3 mRNA-LNP + ~$350 oral HPI + ~$260 Prime-Pull)",
+        "outpatient_procedure_cost_usd": "600 - 1,400 (3x 15-min image-guided S2-S4 periganglionic injections; $0 if 2nd-gen dermal retrograde eVLP succeeds)",
+        "global_scalability_500M_patients": "Highly scalable via existing global mRNA-LNP IVT infrastructure"
+      }
+    }
+  }
+}
