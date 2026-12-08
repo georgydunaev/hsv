@@ -1,0 +1,1576 @@
+{
+  "genomes_analyzed": {
+    "HSV1": [
+      "HSV1_F_GU734771.1.fasta",
+      "HSV1_KOS_JQ673480.1.fasta",
+      "HSV1_McKrae_JQ730035.1.fasta",
+      "HSV1_NC_001806.2.fasta"
+    ],
+    "HSV2": [
+      "HSV2_51SV_PZ135825.1.fasta",
+      "HSV2_G_OM370995.1.fasta",
+      "HSV2_NC_001798.2.fasta",
+      "HSV2_SD90e_KF781518.1.fasta"
+    ]
+  },
+  "conserved_20mer_counts": {
+    "pan_HSV1_4strains": 215164,
+    "pan_HSV2_4strains": 250844,
+    "pan_HSV1_and_HSV2_8strains": 15118
+  },
+  "epigenetic_cpg_landscape": {
+    "HSV1_whole_genome": {
+      "len": 152222,
+      "gc_pct": 68.3,
+      "cpg_count": 17918,
+      "cpg_per_100bp": 11.77,
+      "obs_exp": 1.009
+    },
+    "HSV2_whole_genome": {
+      "len": 154675,
+      "gc_pct": 70.38,
+      "cpg_count": 20276,
+      "cpg_per_100bp": 13.11,
+      "obs_exp": 1.059
+    },
+    "HSV1_IE_promoters": {
+      "RL2": {
+        "promoter_window": "1662..2661",
+        "len": 1000,
+        "gc_pct": 67.4,
+        "cpg_count": 86,
+        "cpg_per_100bp": 8.6,
+        "obs_exp": 0.757
+      },
+      "UL54": {
+        "promoter_window": "113135..114134",
+        "len": 1000,
+        "gc_pct": 66.3,
+        "cpg_count": 103,
+        "cpg_per_100bp": 10.3,
+        "obs_exp": 0.941
+      },
+      "RS1": {
+        "promoter_window": "130732..131731",
+        "len": 1000,
+        "gc_pct": 76.2,
+        "cpg_count": 167,
+        "cpg_per_100bp": 16.7,
+        "obs_exp": 1.151
+      },
+      "US1": {
+        "promoter_window": "132047..133046",
+        "len": 1000,
+        "gc_pct": 71.9,
+        "cpg_count": 137,
+        "cpg_per_100bp": 13.7,
+        "obs_exp": 1.075
+      },
+      "US12": {
+        "promoter_window": "145183..146182",
+        "len": 1000,
+        "gc_pct": 72.7,
+        "cpg_count": 135,
+        "cpg_per_100bp": 13.5,
+        "obs_exp": 1.037
+      }
+    },
+    "HSV2_IE_promoters": {
+      "RL2": {
+        "promoter_window": "1703..2702",
+        "len": 1000,
+        "gc_pct": 71.5,
+        "cpg_count": 113,
+        "cpg_per_100bp": 11.3,
+        "obs_exp": 0.887
+      },
+      "UL54": {
+        "promoter_window": "114024..115023",
+        "len": 1000,
+        "gc_pct": 68.1,
+        "cpg_count": 125,
+        "cpg_per_100bp": 12.5,
+        "obs_exp": 1.082
+      },
+      "RS1": {
+        "promoter_window": "131703..132702",
+        "len": 1000,
+        "gc_pct": 76.2,
+        "cpg_count": 172,
+        "cpg_per_100bp": 17.2,
+        "obs_exp": 1.185
+      },
+      "US1": {
+        "promoter_window": "133141..134140",
+        "len": 1000,
+        "gc_pct": 75.0,
+        "cpg_count": 126,
+        "cpg_per_100bp": 12.6,
+        "obs_exp": 0.926
+      },
+      "US12": {
+        "promoter_window": "147132..148131",
+        "len": 1000,
+        "gc_pct": 68.9,
+        "cpg_count": 115,
+        "cpg_per_100bp": 11.5,
+        "obs_exp": 0.977
+      }
+    }
+  },
+  "pan_hsv_target_counts": {
+    "SpCas9_NGG_8strains": 331,
+    "SpCas9_by_gene": {
+      "RL2": 12,
+      "RS1": 36,
+      "UL5": 8,
+      "UL9": 28,
+      "UL19": 45,
+      "UL29": 72,
+      "UL30": 104,
+      "UL52": 9,
+      "UL54": 6,
+      "UL8": 4,
+      "UL48": 7
+    },
+    "SaCas9_NNGRRT_8strains": 28,
+    "Cas12a_TTTV_8strains": 11,
+    "HSV1_diploid_repeat_SpCas9": 553,
+    "HSV2_diploid_repeat_SpCas9": 302
+  },
+  "top_pan_spcas9_by_gene": {
+    "RL2": [
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "RL2",
+        "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+        "spacer": "TCATGCACGGGATGCAGAAG",
+        "hsv1_pam": "CGG",
+        "gc_pct": 55.0,
+        "hsv1_pos": 3434,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 2,
+        "cuts_per_episome_hsv2": 2,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "RL2",
+        "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+        "spacer": "GCCGTGGACTTTATCTGGAC",
+        "hsv1_pam": "GGG",
+        "gc_pct": 55.0,
+        "hsv1_pos": 3615,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 2,
+        "cuts_per_episome_hsv2": 2,
+        "score": 95.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "RL2",
+        "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+        "spacer": "CGTCGGAGTGGAACAGCCTC",
+        "hsv1_pam": "TGG",
+        "gc_pct": 65.0,
+        "hsv1_pos": 5336,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 2,
+        "cuts_per_episome_hsv2": 2,
+        "score": 93.75
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "RL2",
+        "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+        "spacer": "GAGGCTGTTCCACTCCGACG",
+        "hsv1_pam": "CGG",
+        "gc_pct": 65.0,
+        "hsv1_pos": 5333,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 2,
+        "cuts_per_episome_hsv2": 2,
+        "score": 89.75
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "RL2",
+        "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+        "spacer": "AGGCTGTTCCACTCCGACGC",
+        "hsv1_pam": "GGG",
+        "gc_pct": 65.0,
+        "hsv1_pos": 5332,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 2,
+        "cuts_per_episome_hsv2": 2,
+        "score": 89.75
+      }
+    ],
+    "RS1": [
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "RS1",
+        "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+        "spacer": "AGCAGTACGCCCTGATCACG",
+        "hsv1_pam": "CGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 129998,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 2,
+        "cuts_per_episome_hsv2": 2,
+        "score": 91.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "RS1",
+        "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+        "spacer": "TGTACAGCAGCCGCGTGATC",
+        "hsv1_pam": "AGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 129988,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 2,
+        "cuts_per_episome_hsv2": 2,
+        "score": 87.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "RS1",
+        "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+        "spacer": "GTACAGCAGCCGCGTGATCA",
+        "hsv1_pam": "GGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 129989,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 2,
+        "cuts_per_episome_hsv2": 2,
+        "score": 87.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "RS1",
+        "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+        "spacer": "GCAGGAAGCCCTTCTGCGCG",
+        "hsv1_pam": "CGG",
+        "gc_pct": 70.0,
+        "hsv1_pos": 129733,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 2,
+        "cuts_per_episome_hsv2": 2,
+        "score": 84.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "RS1",
+        "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+        "spacer": "GCGTGCTGCTGCTGTCCACG",
+        "hsv1_pam": "CGG",
+        "gc_pct": 70.0,
+        "hsv1_pos": 128120,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 2,
+        "cuts_per_episome_hsv2": 2,
+        "score": 84.25
+      }
+    ],
+    "UL5": [
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL5",
+        "function": "Helicase-primase helicase subunit (replication essential)",
+        "spacer": "CGTACTCCAGCACCTTCATG",
+        "hsv1_pam": "AGG",
+        "gc_pct": 55.0,
+        "hsv1_pos": 14052,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL5",
+        "function": "Helicase-primase helicase subunit (replication essential)",
+        "spacer": "GTTTCGCGGGAATCACGTCC",
+        "hsv1_pam": "AGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 14661,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL5",
+        "function": "Helicase-primase helicase subunit (replication essential)",
+        "spacer": "CTGCATGTGCTCCTCGGTGA",
+        "hsv1_pam": "TGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 14023,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 95.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL5",
+        "function": "Helicase-primase helicase subunit (replication essential)",
+        "spacer": "TGCATGTGCTCCTCGGTGAT",
+        "hsv1_pam": "GGG",
+        "gc_pct": 55.0,
+        "hsv1_pos": 14024,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 95.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL5",
+        "function": "Helicase-primase helicase subunit (replication essential)",
+        "spacer": "ATGACCATCACGCGCTCCCA",
+        "hsv1_pam": "GGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 12689,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 87.25
+      }
+    ],
+    "UL9": [
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL9",
+        "function": "Origin-binding helicase (oriL/oriS replication initiation)",
+        "spacer": "TGCATGTAGCGGTCGTAGTG",
+        "hsv1_pam": "GGG",
+        "gc_pct": 55.0,
+        "hsv1_pos": 21207,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL9",
+        "function": "Origin-binding helicase (oriL/oriS replication initiation)",
+        "spacer": "GCATGTAGCGGTCGTAGTGG",
+        "hsv1_pam": "GGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 21208,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL9",
+        "function": "Origin-binding helicase (oriL/oriS replication initiation)",
+        "spacer": "TGGTACACGGACACCATGTC",
+        "hsv1_pam": "CGG",
+        "gc_pct": 55.0,
+        "hsv1_pos": 22113,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL9",
+        "function": "Origin-binding helicase (oriL/oriS replication initiation)",
+        "spacer": "CTACGACCGCTACATGCAGC",
+        "hsv1_pam": "TGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 21202,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL9",
+        "function": "Origin-binding helicase (oriL/oriS replication initiation)",
+        "spacer": "GCTGCATGTAGCGGTCGTAG",
+        "hsv1_pam": "TGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 21205,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 95.25
+      }
+    ],
+    "UL19": [
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL19",
+        "function": "VP5 major capsid protein (capsid assembly essential)",
+        "spacer": "TCTGGCCGTGGTCGTACATG",
+        "hsv1_pam": "AGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 36836,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL19",
+        "function": "VP5 major capsid protein (capsid assembly essential)",
+        "spacer": "TACACGGCCATGCACTCCTC",
+        "hsv1_pam": "GGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 38461,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL19",
+        "function": "VP5 major capsid protein (capsid assembly essential)",
+        "spacer": "AGAGCCAGGTTGGCGTTGTC",
+        "hsv1_pam": "GGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 38908,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL19",
+        "function": "VP5 major capsid protein (capsid assembly essential)",
+        "spacer": "GTTCGTGAACGACTACTCGC",
+        "hsv1_pam": "TGG",
+        "gc_pct": 55.0,
+        "hsv1_pos": 38519,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL19",
+        "function": "VP5 major capsid protein (capsid assembly essential)",
+        "spacer": "CAGGACGAACGTCAGGTCCA",
+        "hsv1_pam": "TGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 39318,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 95.25
+      }
+    ],
+    "UL29": [
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL29",
+        "function": "ICP8 single-stranded DNA-binding protein (replication essential)",
+        "spacer": "ACGTCTCCTGCATGATGGTC",
+        "hsv1_pam": "CGG",
+        "gc_pct": 55.0,
+        "hsv1_pos": 60332,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL29",
+        "function": "ICP8 single-stranded DNA-binding protein (replication essential)",
+        "spacer": "CGTCTCCTGCATGATGGTCC",
+        "hsv1_pam": "GGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 60333,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL29",
+        "function": "ICP8 single-stranded DNA-binding protein (replication essential)",
+        "spacer": "GGCCGTGAACGTAATGTCGG",
+        "hsv1_pam": "CGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 61197,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL29",
+        "function": "ICP8 single-stranded DNA-binding protein (replication essential)",
+        "spacer": "GCCGTGAACGTAATGTCGGC",
+        "hsv1_pam": "GGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 61198,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL29",
+        "function": "ICP8 single-stranded DNA-binding protein (replication essential)",
+        "spacer": "CCGTGAACGTAATGTCGGCG",
+        "hsv1_pam": "GGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 61199,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      }
+    ],
+    "UL30": [
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL30",
+        "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+        "spacer": "CCTGTACCCCAGCATCATCC",
+        "hsv1_pam": "AGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 64966,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL30",
+        "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+        "spacer": "AGGTCCCGTCCATCAAGGAC",
+        "hsv1_pam": "CGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 65997,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL30",
+        "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+        "spacer": "TCTGGGCCACGATCACGTAC",
+        "hsv1_pam": "GGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 66022,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL30",
+        "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+        "spacer": "AAGTCCTGGATGTCCCTCTC",
+        "hsv1_pam": "CGG",
+        "gc_pct": 55.0,
+        "hsv1_pos": 65876,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL30",
+        "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+        "spacer": "GTTGTGGGCCTGGATGATGC",
+        "hsv1_pam": "TGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 64974,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 99.25
+      }
+    ],
+    "UL52": [
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL52",
+        "function": "Helicase-primase primase subunit (replication essential)",
+        "spacer": "GGCAAAGCACTGCTGACACA",
+        "hsv1_pam": "AGG",
+        "gc_pct": 55.0,
+        "hsv1_pos": 112101,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 95.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL52",
+        "function": "Helicase-primase primase subunit (replication essential)",
+        "spacer": "AAAGGGGACGGGCTCCTTCA",
+        "hsv1_pam": "GGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 110943,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 95.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL52",
+        "function": "Helicase-primase primase subunit (replication essential)",
+        "spacer": "GAAAGGGGACGGGCTCCTTC",
+        "hsv1_pam": "AGG",
+        "gc_pct": 65.0,
+        "hsv1_pos": 110944,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 89.75
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL52",
+        "function": "Helicase-primase primase subunit (replication essential)",
+        "spacer": "TTGTTTATTGGGGACGGAAG",
+        "hsv1_pam": "TGG",
+        "gc_pct": 45.0,
+        "hsv1_pos": 109327,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 84.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL52",
+        "function": "Helicase-primase primase subunit (replication essential)",
+        "spacer": "TGTTTATTGGGGACGGAAGT",
+        "hsv1_pam": "GGG",
+        "gc_pct": 45.0,
+        "hsv1_pos": 109328,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 84.25
+      }
+    ],
+    "UL54": [
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL54",
+        "function": "ICP27 immediate-early mRNA export regulator (IE essential)",
+        "spacer": "TTCCATGTCCTCGTCCGACG",
+        "hsv1_pam": "AGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 113865,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 95.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL54",
+        "function": "ICP27 immediate-early mRNA export regulator (IE essential)",
+        "spacer": "GGAGTGTTCCTCGTCGGACG",
+        "hsv1_pam": "AGG",
+        "gc_pct": 65.0,
+        "hsv1_pos": 113857,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 89.75
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL54",
+        "function": "ICP27 immediate-early mRNA export regulator (IE essential)",
+        "spacer": "CACGCAGTCGCGCATGGCCT",
+        "hsv1_pam": "TGG",
+        "gc_pct": 70.0,
+        "hsv1_pos": 114741,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 80.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL54",
+        "function": "ICP27 immediate-early mRNA export regulator (IE essential)",
+        "spacer": "CTCGCCAACCGCGTCGAGCG",
+        "hsv1_pam": "TGG",
+        "gc_pct": 75.0,
+        "hsv1_pos": 115040,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 74.75
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL54",
+        "function": "ICP27 immediate-early mRNA export regulator (IE essential)",
+        "spacer": "GCGCAGCACGCAGTCGCGCA",
+        "hsv1_pam": "TGG",
+        "gc_pct": 75.0,
+        "hsv1_pos": 114747,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 74.75
+      }
+    ],
+    "UL8": [
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL8",
+        "function": "Helicase-primase accessory subunit (replication essential)",
+        "spacer": "GGACCGTGGTATGCCACTGC",
+        "hsv1_pam": "CGG",
+        "gc_pct": 65.0,
+        "hsv1_pos": 19631,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 93.75
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL8",
+        "function": "Helicase-primase accessory subunit (replication essential)",
+        "spacer": "CAAAACCGCGCCGTCCAGAC",
+        "hsv1_pam": "GGG",
+        "gc_pct": 65.0,
+        "hsv1_pos": 19252,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 89.75
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL8",
+        "function": "Helicase-primase accessory subunit (replication essential)",
+        "spacer": "CTGGTCGAGGTGTGCGAGGT",
+        "hsv1_pam": "GGG",
+        "gc_pct": 65.0,
+        "hsv1_pos": 19771,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 89.75
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL8",
+        "function": "Helicase-primase accessory subunit (replication essential)",
+        "spacer": "GGACCTGGTCGAGGTGTGCG",
+        "hsv1_pam": "AGG",
+        "gc_pct": 70.0,
+        "hsv1_pos": 19775,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 84.25
+      }
+    ],
+    "UL48": [
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL48",
+        "function": "VP16 tegument transactivator (Phase II reactivation trigger)",
+        "spacer": "ACGCGGCCCATAGGATCTCG",
+        "hsv1_pam": "CGG",
+        "gc_pct": 65.0,
+        "hsv1_pos": 104354,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 93.75
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL48",
+        "function": "VP16 tegument transactivator (Phase II reactivation trigger)",
+        "spacer": "CGTACGCCGAGCAGATGATG",
+        "hsv1_pam": "CGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 104334,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 91.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL48",
+        "function": "VP16 tegument transactivator (Phase II reactivation trigger)",
+        "spacer": "CATCATCTGCTCGGCGTACG",
+        "hsv1_pam": "CGG",
+        "gc_pct": 60.0,
+        "hsv1_pos": 104337,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 87.25
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL48",
+        "function": "VP16 tegument transactivator (Phase II reactivation trigger)",
+        "spacer": "CATTCGCGCCCACGGCGACG",
+        "hsv1_pam": "TGG",
+        "gc_pct": 75.0,
+        "hsv1_pos": 104678,
+        "strand": "-",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 74.75
+      },
+      {
+        "editor": "SpCas9 (NGG)",
+        "gene": "UL48",
+        "function": "VP16 tegument transactivator (Phase II reactivation trigger)",
+        "spacer": "GCTCGGCGTACGCGGCCCAT",
+        "hsv1_pam": "AGG",
+        "gc_pct": 75.0,
+        "hsv1_pos": 104345,
+        "strand": "+",
+        "cuts_per_episome_hsv1": 1,
+        "cuts_per_episome_hsv2": 1,
+        "score": 54.75
+      }
+    ]
+  },
+  "top_pan_spcas9": [
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RL2",
+      "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+      "spacer": "TCATGCACGGGATGCAGAAG",
+      "hsv1_pam": "CGG",
+      "gc_pct": 55.0,
+      "hsv1_pos": 3434,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 99.25
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RL2",
+      "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+      "spacer": "GCCGTGGACTTTATCTGGAC",
+      "hsv1_pam": "GGG",
+      "gc_pct": 55.0,
+      "hsv1_pos": 3615,
+      "strand": "+",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 95.25
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RL2",
+      "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+      "spacer": "CGTCGGAGTGGAACAGCCTC",
+      "hsv1_pam": "TGG",
+      "gc_pct": 65.0,
+      "hsv1_pos": 5336,
+      "strand": "+",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 93.75
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "AGCAGTACGCCCTGATCACG",
+      "hsv1_pam": "CGG",
+      "gc_pct": 60.0,
+      "hsv1_pos": 129998,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 91.25
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RL2",
+      "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+      "spacer": "GAGGCTGTTCCACTCCGACG",
+      "hsv1_pam": "CGG",
+      "gc_pct": 65.0,
+      "hsv1_pos": 5333,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 89.75
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RL2",
+      "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+      "spacer": "AGGCTGTTCCACTCCGACGC",
+      "hsv1_pam": "GGG",
+      "gc_pct": 65.0,
+      "hsv1_pos": 5332,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 89.75
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RL2",
+      "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+      "spacer": "GATGGTGCTGAACGACCCGC",
+      "hsv1_pam": "TGG",
+      "gc_pct": 65.0,
+      "hsv1_pos": 3532,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 89.75
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RL2",
+      "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+      "spacer": "GGCCGTGGACTTTATCTGGA",
+      "hsv1_pam": "CGG",
+      "gc_pct": 55.0,
+      "hsv1_pos": 3614,
+      "strand": "+",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 87.25
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RL2",
+      "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+      "spacer": "GCCCGTCCAGATAAAGTCCA",
+      "hsv1_pam": "CGG",
+      "gc_pct": 55.0,
+      "hsv1_pos": 3616,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 87.25
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "TGTACAGCAGCCGCGTGATC",
+      "hsv1_pam": "AGG",
+      "gc_pct": 60.0,
+      "hsv1_pos": 129988,
+      "strand": "+",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 87.25
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "GTACAGCAGCCGCGTGATCA",
+      "hsv1_pam": "GGG",
+      "gc_pct": 60.0,
+      "hsv1_pos": 129989,
+      "strand": "+",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 87.25
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "GCAGGAAGCCCTTCTGCGCG",
+      "hsv1_pam": "CGG",
+      "gc_pct": 70.0,
+      "hsv1_pos": 129733,
+      "strand": "+",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 84.25
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "GCGTGCTGCTGCTGTCCACG",
+      "hsv1_pam": "CGG",
+      "gc_pct": 70.0,
+      "hsv1_pos": 128120,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 84.25
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "CGTGCTGCTGCTGTCCACGC",
+      "hsv1_pam": "GGG",
+      "gc_pct": 70.0,
+      "hsv1_pos": 128119,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 84.25
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "GCCTGGGCGGGCAACTGGAC",
+      "hsv1_pam": "CGG",
+      "gc_pct": 75.0,
+      "hsv1_pos": 128175,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 82.75
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RL2",
+      "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+      "spacer": "GGCTGTTCCACTCCGACGCG",
+      "hsv1_pam": "GGG",
+      "gc_pct": 70.0,
+      "hsv1_pos": 5331,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 80.25
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RL2",
+      "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+      "spacer": "GCTGTTCCACTCCGACGCGG",
+      "hsv1_pam": "GGG",
+      "gc_pct": 70.0,
+      "hsv1_pos": 5330,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 80.25
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RL2",
+      "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+      "spacer": "CTCCGCGTGGCGCGTCTTCC",
+      "hsv1_pam": "GGG",
+      "gc_pct": 75.0,
+      "hsv1_pos": 5027,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 78.75
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "CGGGCTGTCCTGCCTGCTGG",
+      "hsv1_pam": "CGG",
+      "gc_pct": 75.0,
+      "hsv1_pos": 128233,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 78.75
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "ACGCGGGACCTGGCCTTCGC",
+      "hsv1_pam": "CGG",
+      "gc_pct": 75.0,
+      "hsv1_pos": 128103,
+      "strand": "-",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 78.75
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "CCGAGATCCGGAAGCAGGCC",
+      "hsv1_pam": "TGG",
+      "gc_pct": 70.0,
+      "hsv1_pos": 129898,
+      "strand": "+",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 76.25
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "CCAGCGCACGGCGCACTGCA",
+      "hsv1_pam": "CGG",
+      "gc_pct": 75.0,
+      "hsv1_pos": 127937,
+      "strand": "+",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 74.75
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "CTGGTCCAGCGCCACGTCCC",
+      "hsv1_pam": "CGG",
+      "gc_pct": 75.0,
+      "hsv1_pos": 129917,
+      "strand": "+",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 74.75
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "TGGTCCAGCGCCACGTCCCC",
+      "hsv1_pam": "GGG",
+      "gc_pct": 75.0,
+      "hsv1_pos": 129918,
+      "strand": "+",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 74.75
+    },
+    {
+      "editor": "SpCas9 (NGG)",
+      "gene": "RS1",
+      "function": "ICP4 major immediate-early transcriptional activator (diploid repeat IRS/TRS)",
+      "spacer": "TGAAGCGGCCCGTGGCGTCG",
+      "hsv1_pam": "CGG",
+      "gc_pct": 75.0,
+      "hsv1_pos": 130282,
+      "strand": "+",
+      "cuts_per_episome_hsv1": 2,
+      "cuts_per_episome_hsv2": 2,
+      "score": 74.75
+    }
+  ],
+  "top_pan_sacas9": [
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "CATGCGAAAGCAGATCCGCTC",
+      "hsv1_pam": "GCGGAT",
+      "gc_pct": 57.1,
+      "score": 100.0
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "TTCGGCGGTGAGGACAAAGTC",
+      "hsv1_pam": "CTGGAT",
+      "gc_pct": 57.1,
+      "score": 100.0
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "GGTTGTGGGCCTGGATGATGC",
+      "hsv1_pam": "TGGGGT",
+      "gc_pct": 61.9,
+      "score": 97.15
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "AGTACGGCCCCGAGTTCGTGA",
+      "hsv1_pam": "CCGGGT",
+      "gc_pct": 61.9,
+      "score": 93.15
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "GCAGGTCCCGTCCATCAAGGA",
+      "hsv1_pam": "CCGGAT",
+      "gc_pct": 61.9,
+      "score": 93.15
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "GGTCTGGGCCACGATCACGTA",
+      "hsv1_pam": "CGGGAT",
+      "gc_pct": 61.9,
+      "score": 93.15
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "CTGCTGGCCGTCGTAGATGGT",
+      "hsv1_pam": "GCGGGT",
+      "gc_pct": 61.9,
+      "score": 93.15
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "CAAAGTCCTGGATGTCCCTCT",
+      "hsv1_pam": "CCGGGT",
+      "gc_pct": 52.4,
+      "score": 92.37
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "CGCTACGGCGGAGGAAACTCG",
+      "hsv1_pam": "TCGAAT",
+      "gc_pct": 66.7,
+      "score": 91.92
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "CGCGACCGTCTCCTCTACCTC",
+      "hsv1_pam": "GCGGGT",
+      "gc_pct": 66.7,
+      "score": 91.92
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "TGTCCCCGTAGATGATGCGCA",
+      "hsv1_pam": "TGGAAT",
+      "gc_pct": 57.1,
+      "score": 89.61
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL19",
+      "function": "VP5 major capsid protein (capsid assembly essential)",
+      "spacer": "CCGTGTTGGCCACCAGATTGG",
+      "hsv1_pam": "CCGGGT",
+      "gc_pct": 61.9,
+      "score": 89.15
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL19",
+      "function": "VP5 major capsid protein (capsid assembly essential)",
+      "spacer": "CTCCAGAAAGCGCACGAGCGA",
+      "hsv1_pam": "CAGGGT",
+      "gc_pct": 61.9,
+      "score": 89.15
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "RL2",
+      "function": "ICP0 immediate-early E3 ubiquitin ligase (diploid repeat TRL/IRL)",
+      "spacer": "CGCGTCGGAGTGGAACAGCCT",
+      "hsv1_pam": "CTGGAT",
+      "gc_pct": 66.7,
+      "score": 87.92
+    },
+    {
+      "editor": "SaCas9 (NNGRRT)",
+      "gene": "UL19",
+      "function": "VP5 major capsid protein (capsid assembly essential)",
+      "spacer": "CGCTGACCTACGCGCTCATGG",
+      "hsv1_pam": "CGGGGT",
+      "gc_pct": 66.7,
+      "score": 87.92
+    }
+  ],
+  "top_pan_cas12a": [
+    {
+      "editor": "Cas12a (TTTV)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "TCCTCACCGCCGAACTGAGC",
+      "hsv1_pam": "TTTG",
+      "gc_pct": 65.0,
+      "score": 93.75
+    },
+    {
+      "editor": "Cas12a (TTTV)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "ACAGACTCTCGGTGATCTTG",
+      "hsv1_pam": "TTTA",
+      "gc_pct": 50.0,
+      "score": 93.75
+    },
+    {
+      "editor": "Cas12a (TTTV)",
+      "gene": "UL52",
+      "function": "Helicase-primase primase subunit (replication essential)",
+      "spacer": "TTTATTGGGGACGGAAGTGG",
+      "hsv1_pam": "TTTG",
+      "gc_pct": 50.0,
+      "score": 93.75
+    },
+    {
+      "editor": "Cas12a (TTTV)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "CCAGCCTGTACCCCAGCATC",
+      "hsv1_pam": "TTTG",
+      "gc_pct": 65.0,
+      "score": 89.75
+    },
+    {
+      "editor": "Cas12a (TTTV)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "CGCACCAGATCCACGCCCTT",
+      "hsv1_pam": "TTTG",
+      "gc_pct": 65.0,
+      "score": 85.75
+    },
+    {
+      "editor": "Cas12a (TTTV)",
+      "gene": "UL29",
+      "function": "ICP8 single-stranded DNA-binding protein (replication essential)",
+      "spacer": "GCAATCAATTCCAACCGGTG",
+      "hsv1_pam": "TTTC",
+      "gc_pct": 50.0,
+      "score": 81.75
+    },
+    {
+      "editor": "Cas12a (TTTV)",
+      "gene": "UL5",
+      "function": "Helicase-primase helicase subunit (replication essential)",
+      "spacer": "GCGGGAATCACGTCCAGGCC",
+      "hsv1_pam": "TTTC",
+      "gc_pct": 70.0,
+      "score": 80.25
+    },
+    {
+      "editor": "Cas12a (TTTV)",
+      "gene": "UL30",
+      "function": "DNA polymerase catalytic subunit (lytic replication essential)",
+      "spacer": "TCAACCGCACCTCCAGGGCC",
+      "hsv1_pam": "TTTA",
+      "gc_pct": 70.0,
+      "score": 80.25
+    },
+    {
+      "editor": "Cas12a (TTTV)",
+      "gene": "UL9",
+      "function": "Origin-binding helicase (oriL/oriS replication initiation)",
+      "spacer": "CCGGGGCGGGGCGCGTTAAA",
+      "hsv1_pam": "TTTC",
+      "gc_pct": 75.0,
+      "score": 78.75
+    },
+    {
+      "editor": "Cas12a (TTTV)",
+      "gene": "UL52",
+      "function": "Helicase-primase primase subunit (replication essential)",
+      "spacer": "GGCGACGCGAGACCCTGACG",
+      "hsv1_pam": "TTTG",
+      "gc_pct": 75.0,
+      "score": 78.75
+    },
+    {
+      "editor": "Cas12a (TTTV)",
+      "gene": "UL29",
+      "function": "ICP8 single-stranded DNA-binding protein (replication essential)",
+      "spacer": "AGGCCGGGAACTGGGCCAGC",
+      "hsv1_pam": "TTTC",
+      "gc_pct": 75.0,
+      "score": 74.75
+    }
+  ],
+  "top_diploid_hsv1_spcas9": [
+    {
+      "gene": "RL2",
+      "spacer": "GTCCCCACTGACTCATACGC",
+      "gc_pct": 60.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "GCGGGAGAAGAGGGAAGAAG",
+      "gc_pct": 60.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "GGGAGAAGAGGGAAGAAGAG",
+      "gc_pct": 55.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "AAGAGGGAAGAAGAGGGGTC",
+      "gc_pct": 55.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "GACACGGAACTGTTCGAGAC",
+      "gc_pct": 55.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "ACACGGAACTGTTCGAGACG",
+      "gc_pct": 55.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "AACACCACCACCAACAGCAG",
+      "gc_pct": 55.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "GGTTGGGGTTGTTGAAGCGG",
+      "gc_pct": 60.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "CCCATCCTGGACATGGAGAC",
+      "gc_pct": 60.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "CCATCCTGGACATGGAGACG",
+      "gc_pct": 60.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    }
+  ],
+  "top_diploid_hsv2_spcas9": [
+    {
+      "gene": "RL2",
+      "spacer": "GGATGCTCAACGACATGCAG",
+      "gc_pct": 55.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "CACGGACACGGAGATGTTCG",
+      "gc_pct": 60.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "GGACACGGAGATGTTCGAGG",
+      "gc_pct": 60.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "GACACGGAGATGTTCGAGGC",
+      "gc_pct": 60.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "GCATCCCGTGCATGAAGACC",
+      "gc_pct": 60.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "CGACACCCAAGCACAGAGTC",
+      "gc_pct": 60.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "CATGGAGACGGGCCACATAG",
+      "gc_pct": 60.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "GAACAGCCTCTGGATGACCC",
+      "gc_pct": 60.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "GGGCAACATGCTCTTTGACC",
+      "gc_pct": 55.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    },
+    {
+      "gene": "RL2",
+      "spacer": "GAGTCGCTGATGACTATGGG",
+      "gc_pct": 55.0,
+      "cuts_per_episome": 2,
+      "score": 99.25
+    }
+  ]
+}
